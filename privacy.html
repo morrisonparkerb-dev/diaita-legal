@@ -16,7 +16,7 @@
   </nav>
 
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective date: July 24, 2026</p>
+  <p class="meta">Effective date: July 25, 2026</p>
 
   <p>Diaita (&ldquo;we&rdquo;, &ldquo;us&rdquo;, the &ldquo;App&rdquo;) is a meal and macro tracking app. We built it
   to be <strong>privacy-first</strong>: your profile, meals, goals, and history stay on your
@@ -27,8 +27,8 @@
   <h2>1. The short version</h2>
   <div class="summary">
     <ul>
-      <li>Your <strong>body details, goals, and logged meals stay on your device.</strong> We do not transmit or store them on our servers.</li>
-      <li><strong>Your account</strong> (email + password) is handled by our authentication provider, <strong>Supabase</strong> — this is the only personal information that leaves your device as a matter of course, and it exists solely to keep your subscription tied to you.</li>
+      <li>Your <strong>profile, goals, and logged meals are stored on your device</strong>, and — once you're signed in — also synced to your account via <strong>Supabase</strong>, so they're restored if you reinstall the App or sign in on a new device.</li>
+      <li><strong>Your account</strong> (email + password) is handled by our authentication provider, <strong>Supabase</strong>, and exists to keep your subscription and your data tied to you, not to a device.</li>
       <li>Beyond that, the <strong>only other data that leaves your device</strong> is a <strong>meal photo or text description</strong> you choose to analyze, sent for AI processing.</li>
       <li>We <strong>do not sell your data</strong>, show third-party ads, or track you across other apps.</li>
     </ul>
@@ -42,14 +42,18 @@
     <li>We do not use your email to send marketing and do not share it with advertisers.</li>
   </ul>
 
-  <h3>Stored only on your device (never sent to us)</h3>
+  <h3>Your profile, goals, and meals</h3>
   <ul>
     <li><strong>Profile you enter during onboarding:</strong> name, sex, age, height, weight, goal, target weight, activity level, and diet preference.</li>
-    <li><strong>Your logged meals, daily goals, history, and app settings</strong> (e.g. units, theme).</li>
+    <li><strong>Your logged meals and daily goals.</strong></li>
   </ul>
-  <p>This information is stored locally using your device's standard app storage. If you
-  delete the App, this data is removed with it (your account itself is unaffected —
-  see §7 for how to delete your account too).</p>
+  <p>This information is stored locally on your device using its standard app storage.
+  Once you're signed in, it is also synced to your account via <strong>Supabase</strong>,
+  so it's restored if you reinstall the App or sign in on a new device — access is
+  restricted to your account by database-level rules, and it is never sold, shared,
+  or used for advertising. Your app appearance/theme setting is not synced; it stays
+  on-device only. Deleting the App removes the on-device copy; deleting your account
+  (see §7) removes the synced copy too.</p>
 
   <h3>Sent off your device only when you use an AI feature</h3>
   <ul>
@@ -76,7 +80,7 @@
   <h2>3. Third-party services</h2>
   <p>We share data only as needed to provide the App's features:</p>
   <ul>
-    <li><strong>Supabase</strong> — account creation and sign-in. (<a href="https://supabase.com/privacy">supabase.com/privacy</a>)</li>
+    <li><strong>Supabase</strong> — account creation/sign-in, and storage of your synced profile, goals, and meal history. (<a href="https://supabase.com/privacy">supabase.com/privacy</a>)</li>
     <li><strong>Anthropic</strong> — AI analysis of meal photos/descriptions. (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>)</li>
     <li><strong>RevenueCat</strong> — subscription management and analytics. (<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>)</li>
     <li><strong>Apple</strong> — App Store payments and subscriptions. (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>)</li>
@@ -87,16 +91,16 @@
   <ul>
     <li>On-device data persists until you delete it in the App or uninstall the App.</li>
     <li>AI requests are processed transiently and are not retained on our servers.</li>
-    <li>Your account (email, password) is retained by Supabase until you request deletion (see §7) or delete it yourself.</li>
+    <li>Your account (email, password) and your synced profile, goals, and meal history are retained by Supabase until you request deletion (see §7) or delete them yourself.</li>
     <li>Subscription records are retained by Apple/RevenueCat per their policies.</li>
   </ul>
 
   <h2>5. Security</h2>
   <p>Data sent off your device is transmitted over encrypted connections (HTTPS). Your
   password is never stored in plain text — Supabase handles it using industry-standard
-  secure hashing. Your profile, meals, and history are not stored on any server, so
-  there is no central database of that information to be breached; your account
-  (email + password) is held only by Supabase, our authentication provider.</p>
+  secure hashing. Your synced profile, goals, and meal history are stored in Supabase
+  under database-level access rules that restrict them to your account only — no other
+  user or app can read them, and they are never sold, shared, or used for advertising.</p>
 
   <h2>6. Children's privacy</h2>
   <p>Diaita is not directed to children under 13 (or the minimum age of digital consent in
@@ -106,7 +110,7 @@
   <ul>
     <li><strong>Edit or remove your on-device data:</strong> update your profile in the App, or delete the App to
     remove all on-device data.</li>
-    <li><strong>Delete your account:</strong> email us (below) and we'll delete your account (email and password) from Supabase. This does not affect on-device data, which you remove by deleting the App.</li>
+    <li><strong>Delete your account:</strong> email us (below) and we'll delete your account (email and password) and your synced profile, goals, and meal history from Supabase. This does not affect on-device data, which you remove by deleting the App.</li>
     <li><strong>Manage your subscription:</strong> through your Apple ID → Subscriptions settings.</li>
     <li>Depending on your location (e.g. EEA/UK/California), you may have rights to access or
     delete personal data. Your on-device data is already under your direct control; for
