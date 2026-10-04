@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diaita — Snap a meal, get the macros</title>
+<meta name="description" content="Diaita is an AI calorie and macro tracker for iPhone. Photograph your meal and get calories, protein, carbs and fat in seconds.">
+<meta property="og:title" content="Diaita — Snap a meal, get the macros">
+<meta property="og:description" content="Photograph your meal. Calories, protein, carbs and fat in seconds.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://morrisonparkerb-dev.github.io/diaita-legal/get.html">
+<meta property="og:image" content="https://morrisonparkerb-dev.github.io/diaita-legal/icon.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+  :root{
+    --bg:#07080A; --panel:#111417; --line:#20262b;
+    --fg:#eef2f4; --dim:#9aa6b0; --accent:#3ddc97; --accent-ink:#06281b;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{
+    background:var(--bg); color:var(--fg);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased; -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:56px 20px 72px}
+  .hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px}
+  .icon{width:104px;height:104px;border-radius:24px;display:block;box-shadow:0 10px 36px rgba(0,0,0,.55)}
+  h1{font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.12;letter-spacing:-.025em;margin:6px 0 0;max-width:15ch}
+  .sub{color:var(--dim);font-size:1.08rem;margin:0;max-width:40ch}
+  .cta{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--accent);color:var(--accent-ink);
+    font-weight:700;font-size:1.02rem;text-decoration:none;
+    padding:15px 28px;border-radius:999px;margin-top:6px;
+  }
+  .cta:hover{filter:brightness(1.07)}
+  .note{color:var(--dim);font-size:.88rem;margin:0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;margin:52px 0 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .card h2{font-size:1.02rem;margin:0 0 6px;letter-spacing:-.01em}
+  .card p{margin:0;color:var(--dim);font-size:.95rem;line-height:1.55}
+  .steps{margin:48px 0 0;padding:0;list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-top:1px solid var(--line)}
+  .steps li::before{
+    content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;
+    background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:.9rem;
+    display:flex;align-items:center;justify-content:center;margin-top:1px;
+  }
+  .steps b{display:block;font-weight:600}
+  .steps span{color:var(--dim);font-size:.95rem}
+  .tail{text-align:center;margin:52px 0 0}
+  footer{text-align:center;color:var(--dim);font-size:.85rem;padding:0 20px 48px}
+  footer a{color:var(--dim)}
+  @media (max-width:520px){ .wrap{padding-top:40px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <img class="icon" src="icon.png" alt="Diaita app icon">
+    <h1>Snap a meal. Get the macros.</h1>
+    <p class="sub">Diaita photographs your food and estimates calories, protein, carbs and fat in seconds — then logs it against a daily plan built around your goal.</p>
+    <a class="cta" href="https://apps.apple.com/us/app/diaita-ai-calorie-counter/id6780216806">Download on the App Store</a>
+    <p class="note">Free on iPhone · iOS 15 and later</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>No database hunting</h2>
+      <p>Point the camera at your plate. No searching for "grilled chicken breast, 6 oz" ever again.</p>
+    </div>
+    <div class="card">
+      <h2>A plan that fits you</h2>
+      <p>A few questions set your daily calories and macros around your body, activity and goal. Change the goal and the plan recalculates.</p>
+    </div>
+    <div class="card">
+      <h2>Meal ideas that fit</h2>
+      <p>Diaita looks at the macros you have left today and suggests meals that actually fill them — and says so honestly when a target can't be hit.</p>
+    </div>
+    <div class="card">
+      <h2>You stay in control</h2>
+      <p>Review and edit every estimate before it's logged. Calorie ring, macro bars and a history calendar show exactly where you stand.</p>
+    </div>
+  </div>
+
+  <ol class="steps">
+    <li><span><b>Photograph the meal</b>or pick one from your library.</span></li>
+    <li><span><b>Check the estimate</b>calories, protein, carbs and fat — edit anything that looks off.</span></li>
+    <li><span><b>Log it</b>and watch the day's ring fill.</span></li>
+  </ol>
+
+  <div class="tail">
+    <a class="cta" href="https://apps.apple.com/us/app/diaita-ai-calorie-counter/id6780216806">Get Diaita free</a>
+  </div>
+
+</div>
+<footer>
+  © 2026 Diaita · <a href="index.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
+</footer>
+</body>
+</html>
